@@ -22,4 +22,4 @@ Activities Completed:
 
     Google & GitHub Dorking
 
-    📄 [View Week 01 Full Report (PDF)](Cyberster_Week01_Final_Report.pdf)
+    [📄 View Week 01 Full Report (PDF)](./Cyberster_Week01_Final_Report.pdf)
