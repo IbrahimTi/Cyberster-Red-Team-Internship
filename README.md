@@ -1,25 +1,19 @@
-# Cyberster-Red-Team-Internship
+# Cyberster Red Team Internship – Batch 3
+
 Internship reports and technical documentation from Cyberster Red Team Internship Batch 3.
-Cyberster Red Team Internship – Batch 3
 
-This repository contains my weekly reports and technical documentation from the Cyberster Red Team Internship.
-Weekly Reports
-Week 01 – Passive OSINT & Reconnaissance
+## Weekly Reports
 
-Activities Completed:
+### Week 01 – Passive OSINT & Reconnaissance
 
-    Passive OSINT
+**Activities Completed:**
 
-    Subdomain Enumeration
+- Passive OSINT
+- Subdomain Enumeration
+- DNS Enumeration
+- WHOIS Lookup
+- Visual Reconnaissance
+- Technology Identification
+- Google & GitHub Dorking
 
-    DNS Enumeration
-
-    WHOIS Lookup
-
-    Visual Reconnaissance
-
-    Technology Identification
-
-    Google & GitHub Dorking
-
-    [📄 View Week 01 Full Report (PDF)](./Cyberster_Week01_Final_Report.pdf)
+📄 [View Week 01 Full Report (PDF)](./Cyberster_Week01_Final_Report.pdf)
